@@ -12,6 +12,12 @@ header {
     object-fit: contain;
 }
 
+.titulo {
+
+font-size: xx-large;
+
+}
+
 nav {
     min-height: 50px;
     background-color: var(--fondo-secundario);
