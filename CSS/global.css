@@ -1,0 +1,36 @@
+/* Decisión: uso variables CSS para poder cambiar toda
+la paleta desde un mismo sitio, en vez de modificar
+los colores de cada elemento por separado. */
+
+:root {
+    --fondo-principal: #0D1117;
+    --fondo-secundario: #161B22;
+    --superficies: #242B35;
+
+    --color-principal: #E53946;
+    --color-secundario: #FF626D;
+
+    --texto-principal: #F1F5F9;
+    --texto-secundario: #9CA3AF;
+
+    --valoraciones: #FFC857;
+
+    --font-principal: 'Outfit', sans-serif;
+}
+
+.modo-dia {
+    --fondo-principal: #FFFFFF;
+    --fondo-secundario: #EEEEEE;
+    --superficies: #DDDDDD;
+    --texto-principal: #161B22;
+}
+
+body {
+    font-family: var(--font-principal);
+    color: var(--texto-principal);
+    background-color: var(--fondo-principal);
+}
+
+h1 {
+    color: var(--texto-principal);
+}

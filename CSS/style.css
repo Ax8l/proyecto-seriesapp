@@ -1,0 +1,103 @@
+header {
+    background-color: var(--superficies);
+}
+
+.cabecera {
+    height: 100px;
+}
+
+.logo {
+    height: 100%;
+    max-width: 25%;
+    object-fit: contain;
+}
+
+nav {
+    min-height: 50px;
+    background-color: var(--fondo-secundario);
+}
+
+.btn-catalogo {
+    background-color: var(--color-principal);
+    color: var(--texto-principal);
+    border: none;
+    min-width: 5rem;
+}
+
+.btn-catalogo:hover {
+    background-color: var(--color-secundario);
+    color: var(--texto-principal);
+}
+
+.buscador {
+    width: 20rem;
+    max-width: 100%;
+}
+
+.ordenar {
+    width: 12rem;
+    max-width: 100%;
+}
+
+.bi-heart-fill {
+    color: var(--texto-principal);
+    cursor: pointer;
+}
+
+.favorito {
+    color: var(--color-principal);
+}
+
+.enlace-favoritos {
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.enlace-favoritos i {
+    color: var(--color-principal);
+}
+
+.enlace-favoritos:hover {
+    color: var(--color-secundario);
+}
+
+.genero-activo {
+    background-color: var(--texto-principal);
+    color: var(--fondo-principal);
+}
+
+.card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.modal-content {
+    background-color: #161B22;
+    color: #F1F5F9;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+@media (max-width: 768px) {
+
+    .cabecera {
+        height: 70px;
+    }
+
+    .generos {
+        max-height: 120px;
+        overflow-y: auto;
+    }
+
+    .cabecera h2, .enlace-favoritos {
+        font-size: 1rem;
+    }
+
+}
